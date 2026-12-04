@@ -1,1 +1,3 @@
 Le fichier doit s’appeler recap-horlogerie-semaine-JJ-JJ-mois-AAAA.html. La balise <title> doit être « Récap Horlogerie — Semaine du X au Y ». Ajoute une balise og:description d’une phrase résumant l’édition.
+
+La marque affichée s'appelle « Récap horlogerie » (et non Cadran). Utilise ce nom partout : en-tête, <title> et pied de page.
