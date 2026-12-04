@@ -51,7 +51,7 @@ def build_message(path, page_url, latest):
     period, headline, teaser = read_edition(path)
     url = page_url.rstrip("/") + "/" + urllib.parse.quote(latest)
 
-    lines = [f"📖 Nouvelle édition Cadran" + (f" — semaine {period}" if period else ""), ""]
+    lines = [f"📖 Nouvelle édition Récap horlogerie " + (f" — semaine {period}" if period else ""), ""]
     if headline:
         lines.append(headline)
     if teaser:
